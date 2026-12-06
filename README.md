@@ -1,4 +1,4 @@
-<h2 align="left">Anirudh Saksena<br><br>Computer Science Grad | Python Dev & Professional Larper</h2>
+<h2 align="left">Anirudh Saksena<br><br>Computer Science Grad | Professional Larper</h2>
 
 <img
   width="275"
